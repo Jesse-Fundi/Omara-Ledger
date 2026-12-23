@@ -1,0 +1,19 @@
+{
+  "name": "Omara Ledger",
+  "short_name": "Omara Ledger",
+  "description": "Offline personal income, expense, and loan tracker",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#05070e",
+  "theme_color": "#05070e",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
